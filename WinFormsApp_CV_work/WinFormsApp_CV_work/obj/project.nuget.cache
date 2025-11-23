@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "iYbbi5zxvb8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user\\source\\repos\\WinFormsApp_CV_work\\WinFormsApp_CV_work\\WinFormsApp_CV_work.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\cuoreui.winforms\\2025.11.15.1\\cuoreui.winforms.2025.11.15.1.nupkg.sha512"
+  ],
+  "logs": []
+}

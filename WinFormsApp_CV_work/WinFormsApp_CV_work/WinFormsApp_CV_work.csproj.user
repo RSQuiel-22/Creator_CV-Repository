@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Creator_SECTIONS\EDUCATION.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Creator_SECTIONS\EXPERIENCE.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Creator_SECTIONS\Experience_SubUserControls\Experiences_ContentControls.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Creator_SECTIONS\PERSONAL.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Creator_SECTIONS\PROJECTS.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Creator_SECTIONS\Project_SubUserControls\Project_ContentControls.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Creator_SECTIONS\SKILLS.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Creator_SECTIONS\Skills_SubUserControls\Skills_ContentControls.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Creator_SECTIONS\SUMMARY.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
